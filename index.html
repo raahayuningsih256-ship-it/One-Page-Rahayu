@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>1page Desain</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fce4ec;
+      color: #333;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+    /* === HEADER & NAVBAR === */
+    header {
+      background-color: #f48fb1;
+      color: #fff;
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      text-align: center;
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    .navbar {
+      margin-top: 15px;
+      text-align: center;
+    }
+
+    .nav-list {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .nav-link {
+      color: white;
+      text-decoration: none;
+      padding: 8px 15px;
+      transition: background-color 0.3s;
+      border-radius: 5px;
+    }
+
+    .nav-link:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    /* === SECTIONS === */
+    section {
+      background-color: #fff;
+      padding: 40px 30px;
+      margin: 20px auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+
+    section h2 {
+      color: #f48fb1;
+      margin-bottom: 20px;
+      border-left: 4px solid #f48fb1;
+      padding-left: 12px;
+    }
+
+    #about img {
+      margin-top: 15px;
+      border-radius: 10px;
+    }
+
+    /* === FRIENDS SECTION === */
+    .friends-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .friend {
+      background-color: #fce4ec;
+      padding: 10px;
+      border-radius: 10px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .friend:hover {
+      transform: translateY(-5px);
+    }
+
+    .friend img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .friend-name {
+      margin-top: 10px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    /* === CONTACT === */
+    .map-container iframe {
+      border-radius: 10px;
+      margin-top: 15px;
+      width: 100%;
+      height: 450px;
+      border: 0;
+    }
+
+    /* === FOOTER === */
+    footer {
+      background-color: #f48fb1;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+
+    /* === RESPONSIVE === */
+    @media (max-width: 480px) {
+      .friend img {
+        height: 120px;
+      }
+
+      .friend-name {
+        font-size: 12px;
+      }
+
+      .map-container iframe {
+        height: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container">
+      <h1 class="logo">Welcome My Website</h1>
+      <nav class="navbar">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#friend" class="nav-link">My Friend</a></li>
+          <li><a href="#contact" class="nav-link">My Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        Hi, let me introduce myself, I'm Tri Rahayu—a RPL student who faces coding every day while thinking: "Is this really my life path?"
+        Luckily, my life isn't just about coding and assignments. There's one thing that has been my savior lately:
+        NCT! 🫶 Of all of them, my heart is most attached to NCT DREAM 💚 Especially Jaemin and Haechan. Damn, they are the ones who save my life 😭✨
+        So even though I'm not sure what I want to be in the future (besides being a loyal NCT fan 😎), at least now I have a reason to stay enthusiastic every day.
+      </p>
+    </section>
+
+    <!-- MY FRIEND -->
+    <section id="friend">
+      <h2>My Friend</h2>
+      <p>
+        My friends are truly amazing. They're not only smart, but also kind and helpful.
+        I feel so blessed to be their friends.
+        Their presence brings joy and warmth to my life.
+        They always support and understand me, making every moment we spend together precious.
+      </p>
+      <div class="friends-container">
+        <div class="friend">
+          <img src="reta.jpeg" alt="Reta">
+          <div class="friend-name">Reta Tiara Oktaviani</div>
+        </div>
+        <div class="friend">
+          <img src="rezky.jpeg" alt="Rezky">
+          <div class="friend-name">Rezky Wahyudi</div>
+        </div>
+        <div class="friend">
+          <img src="naya.jpeg" alt="Naya">
+          <div class="friend-name">Karimatun Ginayah</div>
+        </div>
+        <div class="friend">
+          <img src="linda.jpeg" alt="Linda">
+          <div class="friend-name">Alinda Khalisah</div>
+        </div>
+        <div class="friend">
+          <img src="ulan.jpeg" alt="Ulan">
+          <div class="friend-name">Ulan Sari</div>
+        </div>
+        <div class="friend">
+          <img src="hira.jpeg" alt="Syahira">
+          <div class="friend-name">Syahira</div>
+        </div>
+        <div class="friend">
+          <img src="maitsa.jpeg" alt="Maitsa">
+          <div class="friend-name">Maitsa Talita Zari</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MY CONTACT -->
+    <section id="contact">
+      <h2>My Contact</h2>
+      <p><strong>E-mail:</strong> <a href="mailto:raahayuningsih256@gmail.com">raahayuningsih256@gmail.com</a></p>
+      <p><strong>Instagram:</strong> <a href="https://www.instagram.com/ayuutriiningsihh" target="_blank">@ayuutriiningsihh</a></p>
+      <p><strong>Address:</strong> Jl. AMD Raya RT003/RW001 No. 67, West Pondok Kacang, Pondok Aren, South Tangerang, Banten</p>
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.0657430697065!2d106.6831672!3d-6.2550694!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69fa5176bf82ab%3A0x21a7ef318612963c!2sKantor Kelurahan Pondok Kacang Barat!5e0!3m2!1sid!2sid!4v1754921581856!5m2!1sid!2sid"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 My Website - Dibuat oleh Rahayu</p>
+  </footer>
+</body>
+</html>
+
